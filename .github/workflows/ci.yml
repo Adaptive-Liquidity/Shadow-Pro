@@ -102,7 +102,7 @@ jobs:
         run: cargo audit
 
       - name: Install cargo-auditable
-        uses: taiki-e/install-action@5b4d68e2e660441203ab128a23676f1e4faf1532 # v2
+        uses: taiki-e/install-action@ba47c86ac325773530516bb756137ac718732518 # v2
         with:
           tool: cargo-auditable@0.7.5
           fallback: none
